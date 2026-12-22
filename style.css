@@ -11,7 +11,7 @@ p{
 }
 
 body {
-    background-color: honeydew;
+    background-color: rgb(255, 215, 242);
     display: grid;
     justify-content: center;
     align-items: center;
